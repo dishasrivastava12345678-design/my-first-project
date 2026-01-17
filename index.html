@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodies Website</title>
+
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="navbar">
+        <a href="#" class="logo">Food<span>.</span></a>
+
+        <div class="menu-btn" id="menu_btn">
+            <i class="ri-menu-line"></i>
+        </div>
+
+        <nav class="navbar" id="nav_links">
+            <a href="#home" style="--i:1">Home</a>
+            <a href="#service" style="--i:2">Service</a>
+            <a href="#about" style="--i:3">About</a>
+            <a href="#menu" style="--i:4">Menu</a>
+            <a href="#contact" style="--i:5">Contact</a>
+            <button id="openLogin" class="login-btn">Login</button>
+        </nav>
+
+        <!-- Cart -->
+          <div class="cart-icon" onclick="window.location.href='cart.html'">
+             <i class="ri-shopping-cart-line"></i>
+                <span id="cartCount">0</span>
+          </div>
+    </header>
+
+
+    <!-- BACKGROUND SHAPES -->
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+        <div class="home-text" data-aos="fade-right">
+            <h1><span>Order</span> Your Favorite Food</h1>
+            <p>Eat good,feel good.
+               "Your favorite flavors-reinvented with a modern twist".</p>
+
+            <a href="#menu" class="btn">Order Now</a>
+        </div>
+
+        <div class="home-img" data-aos="fade-left">
+            <img src="img/bg.jpg" alt="" class="food">
+        </div>
+    </section>
+
+
+    <!-- SERVICES -->
+    <section class="service" id="service">
+        <div class="heading" data-aos="zoom-in">
+            <h2>Our <span>Services</span></h2>
+        </div>
+
+        <div class="service-container">
+
+            <div class="s-box" data-aos="fade-up">
+                <img src="c:\Users\HP\Downloads\Amazon clone\project 2\img\pic3.png" alt="">
+                <h3>Order</h3>
+                <p>Select from wide range of delicious food.</p>
+            </div>
+
+            <div class="s-box" data-aos="fade-up" data-aos-delay="100">
+                <img src="img/pic1.png" alt="">
+                <h3>Shipping</h3>
+                <p>Fastest delivery with tracking updates.</p>
+            </div>
+
+            <div class="s-box" data-aos="fade-up" data-aos-delay="200">
+                <img src="img/pic2.png" alt="">
+                <h3>Delivered</h3>
+                <p>Freshly prepared, delivered hot & safe.</p>
+            </div>
+
+            <div class="s-box" data-aos="fade-up" data-aos-delay="300">
+                <img src="https://www.shutterstock.com/image-vector/247-customer-service-icon-flat-260nw-1645256140.jpg" alt="">
+                <h3>24/7 Support</h3>
+                <p>Get instant help anytime.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="about-img" data-aos="fade-right">
+            <img src="img/pic6.jpg" alt="">
+        </div>
+
+        <div class="about-text" data-aos="fade-left">
+            <h2>We Provide Best <span>Food Service</span></h2>
+
+            <p> I am passionate about providing excellent food service and making sure every customer has a great experience. I pay attention to cleanliness, food hygiene, and serving food on time. I enjoy helping customers and creating a friendly and welcoming environment. I can work well in fast-paced settings and cooperate with my team to keep everything running smoothly. I am dedicated to improving my skills and giving my best to ensure every customer leaves satisfied😊😊.  </p>
+
+            <a href="#" class="btn">Learn More</a>
+        </div>
+    </section>
+
+
+    <!-- MENU -->
+    <section class="menu" id="menu">
+        <div class="heading" data-aos="zoom-in">
+            <h2>Our <span>Menu</span></h2>
+        </div>
+
+        <div class="menu-container">
+
+            <!-- 10 ITEMS (auto added) -->
+
+            <div class="menu-card" data-aos="zoom-in">
+                <img src="img/log.png" height="50">
+                <h3>Burger</h3>
+                <p class="price">₹80</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="menu-card" data-aos="zoom-in">
+                <img src="https://www.foodandwine.com/thmb/iJw7N_NfcPpd-EB8rpYbzrkSFIM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/tomato-mozzarella-pizza-FT-RECIPE0725-e7244e979c504188a049623668c15b2e.jpg">
+                <h3>Pizza</h3>
+                <p class="price">₹180</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="menu-card" data-aos="zoom-in">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR9KvEnkyR7_CHbuFWOVW70qtwh_GLHV0OVA&s">
+                <h3> VegMomos</h3>
+                <p class="price">₹90</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="menu-card" data-aos="zoom-in">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDKmyYeGoiXe4mN_XJpQS72bOA2ixCayuWjQ&s">
+                <h3>Hakka Noodles</h3>
+                <p class="price">₹190</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="menu-card" data-aos="zoom-in">
+                <img src="https://static.toiimg.com/photo/52532656.cms">
+                <h3>Chilli Potato</h3>
+                <p class="price">₹150</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="menu-card" data-aos="zoom-in">
+                <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2024/04/white-sauce-pasta.jpg">
+                <h3> White Sauce Pasta</h3>
+                <p class="price">₹250</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        
+        <div class="contact-text" data-aos="fade-right">
+            <h2>Contact <span>Us</span></h2>
+            <p>Have any questions? Send us a message.</p>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Enter Name">
+                <input type="email" placeholder="Enter Email">
+                <textarea placeholder="Your Message"></textarea>
+                <button class="btn">Send Message</button>
+            </form>
+        </div>
+
+        <div class="contact-img" data-aos="fade-left">
+            <img src="https://thumbs.dreamstime.com/b/modern-restaurant-logo-design-chef-hat-cutlery-creative-featuring-red-fork-knife-yellow-arc-black-background-perfect-388482668.jpg "  width="400">
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Foodies • All Rights Reserved</p>
+    </footer>
+
+
+    <!-- SCROLL TOP BUTTON -->
+    <button id="to-top" class="to-top"><i class="ri-arrow-up-line"></i></button>
+
+
+    <!-- LOGIN POPUP -->
+    <div id="loginPopup" class="popup">
+        <div class="popup-content">
+            <span id="closeLogin" class="close-btn">&times;</span>
+
+            <h2>Login</h2>
+
+            <input type="text" placeholder="Email">
+            <input type="password" placeholder="Password">
+
+            <button class="popup-btn">Login</button>
+
+            <p class="signup-link">Don't have an account? <a href="#">Sign Up</a></p>
+        </div>
+    </div>
+
+
+    <!-- JS -->
+    <script src="index.js"></script>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+</html>

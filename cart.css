@@ -1,0 +1,80 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+    background: radial-gradient(circle at top, #1e002e, #000000);
+    color:white;
+    min-height:100vh;
+}
+
+/* Top checkout button */
+.checkout-btn{
+    background:#ff6b35;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:18px;
+    display:block;
+    margin:25px auto;
+    transition:0.3s ease;
+}
+.checkout-btn:hover{
+    background:#ff3d00;
+    transform:scale(1.08);
+}
+
+/* Cart container */
+.cart-container{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+    padding-bottom:40px;
+}
+
+/* Each cart item box */
+.cart-item{
+    width:330px;
+    background:white;
+    color:black;
+    border-radius:18px;
+    padding:15px;
+    display:flex;
+    align-items:center;
+    gap:16px;
+    box-shadow:0 4px 18px rgba(255,255,255,0.15);
+    transition:0.3s ease;
+}
+
+.cart-item:hover{
+    transform:scale(1.03);
+}
+
+/* Food image */
+.cart-item img{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+/* Remove button */
+.remove-btn{
+    background:#ff6b35;
+    border:none;
+    color:white;
+    padding:7px 15px;
+    font-size:14px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+    margin-left:auto;
+}
+
+.remove-btn:hover{
+    background:#ff3d00;
+    transform:scale(1.1);
+}
